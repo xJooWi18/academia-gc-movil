@@ -1,7 +1,7 @@
 // Service worker de la app del móvil (generado al compilar): guarda en el dispositivo TODO el programa para que la app
 // abra y funcione sin conexión. No guarda datos: el temario y el progreso viven en el almacenamiento de la app.
-const VERSION = '9be81fd55a6c';
-const FILES = ["","apple-touch-icon.png","assets/index-DcIN9_xy.js","assets/index-O9nPDv-i.css","assets/inter-cyrillic-ext-wght-normal-B2xhLi22.woff2","assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2","assets/inter-greek-ext-wght-normal-CGAr0uHJ.woff2","assets/inter-greek-wght-normal-CaVNZxsx.woff2","assets/inter-latin-ext-wght-normal-CFHvXkgd.woff2","assets/inter-latin-wght-normal-C2S99t-D.woff2","assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2","assets/sqlite3-Con_VOcu.wasm","assets/sqlite3-opfs-async-proxy-Ck-yCayi.js","assets/sqlite3-worker1-rI9pESZz.js","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"];
+const VERSION = '4849c63489ce';
+const FILES = ["","apple-touch-icon.png","assets/index-Cahgvd05.js","assets/index-O9nPDv-i.css","assets/inter-cyrillic-ext-wght-normal-B2xhLi22.woff2","assets/inter-cyrillic-wght-normal-CMZtQduZ.woff2","assets/inter-greek-ext-wght-normal-CGAr0uHJ.woff2","assets/inter-greek-wght-normal-CaVNZxsx.woff2","assets/inter-latin-ext-wght-normal-CFHvXkgd.woff2","assets/inter-latin-wght-normal-C2S99t-D.woff2","assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2","assets/sqlite3-Con_VOcu.wasm","assets/sqlite3-opfs-async-proxy-Ck-yCayi.js","assets/sqlite3-worker1-rI9pESZz.js","favicon.svg","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"];
 const CACHE = `academia-gc-movil-${VERSION}`;
 const BASE = new URL('./', self.location.href).pathname;
 const url = (f) => BASE + f;
