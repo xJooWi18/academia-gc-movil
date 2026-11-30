@@ -7,7 +7,17 @@ const BASE = new URL('./', self.location.href).pathname;
 const url = (f) => BASE + f;
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map(url))).then(() => self.skipWaiting()));
+  // Cada archivo se pide con la versión en la dirección: así la CDN no puede devolver una mezcla de versiones
+  // (por ejemplo, un index.html antiguo que apunte a un programa que ya no está guardado).
+  e.waitUntil((async () => {
+    const c = await caches.open(CACHE);
+    await Promise.all(FILES.map(async (f) => {
+      const res = await fetch(`${url(f)}?v=${VERSION}`, { cache: 'reload' });
+      if (!res.ok) throw new Error(`${f}: ${res.status}`);
+      await c.put(url(f), res);
+    }));
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (e) => {
