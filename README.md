@@ -1,4 +1,4 @@
-# Academia GC · app del móvil
+# MyGuardiaCivil · app del móvil
 
 Programa compilado de la app del móvil y de la tablet: https://xjoowi18.github.io/academia-gc-movil/
 
